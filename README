@@ -1,0 +1,25 @@
+
+**Project Overview**
+
+Simple static webpage built with HTML, CSS, and JavaScript. This repository contains a single-page demo that shows structure, styling, and client-side interactivity.
+
+**Usage**
+
+- **Open:** Launch the site by opening [index.html](index.html) in your browser.
+- **Edit:** Modify [style.css](style.css) and [style.js](style.js) to change appearance and behavior.
+
+**Files**
+
+- [index.html](index.html): Main HTML file for the page.
+- [style.css](style.css): Styles for the page.
+- [style.js](style.js): JavaScript behavior for the page.
+
+**Notes**
+
+- No build step required — static files only.
+- Tested by opening `index.html` in modern browsers.
+
+**Author**
+
+Repository owner.
+
